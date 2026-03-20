@@ -1,0 +1,1108 @@
+C:\Users\erden\Documents\obs-studio>cmake --build build_x64 --config Release --parallel
+MSBuild version 18.4.0+6e61e96ac for .NET Framework
+
+  1>Checking Build System
+  Building Custom Rule C:/Users/erden/Documents/obs-studio/deps/w32-pthreads/CMakeLists.txt
+  Building Custom Rule C:/Users/erden/Documents/obs-studio/plugins/win-capture/graphics-hook/CMakeLists.txt
+  Building Custom Rule C:/Users/erden/Documents/obs-studio/libobs/CMakeLists.txt
+  Building Custom Rule C:/Users/erden/Documents/obs-studio/deps/libcaption/CMakeLists.txt
+  Building Custom Rule C:/Users/erden/Documents/obs-studio/deps/blake2/CMakeLists.txt
+  Building Custom Rule C:/Users/erden/Documents/obs-studio/deps/json11/CMakeLists.txt
+  pthread.c
+  blake2b-ref.c
+  obsversion.c
+  caption.c
+  cea708.c
+  eia608.c
+  eia608_charmap.c
+  eia608_from_utf8.c
+  mpeg.c
+  scc.c
+  json11.cpp
+  srt.c
+  Building Custom Rule C:/Users/erden/Documents/obs-studio/deps/blake2/CMakeLists.txt
+  d3d10-capture.cpp
+  d3d11-capture.cpp
+  d3d12-capture.cpp
+  d3d8-capture.cpp
+  d3d9-capture.cpp
+  dxgi-capture.cpp
+  Building Custom Rule C:/Users/erden/Documents/obs-studio/deps/glad/CMakeLists.txt
+  blake2_static.vcxproj -> C:\Users\erden\Documents\obs-studio\build_x64\deps\blake2\blake2_static.dir\Release\blake2_static.lib
+  blake2b-ref.c
+  libobs-version.vcxproj -> C:\Users\erden\Documents\obs-studio\build_x64\libobs\libobs-version.dir\Release\libobs-version.lib
+  glad.c
+  glad_wgl.c
+  utf8.c
+  xds.c
+  blake2.vcxproj -> C:\Users\erden\Documents\obs-studio\build_x64\deps\blake2\blake2.dir\Release\blake2.lib
+  caption.vcxproj -> C:\Users\erden\Documents\obs-studio\build_x64\deps\libcaption\Release\caption.lib
+  obsglad.vcxproj -> C:\Users\erden\Documents\obs-studio\build_x64\deps\glad\obsglad.dir\Release\obsglad.lib
+     Creating library C:/Users/erden/Documents/obs-studio/build_x64/deps/w32-pthreads/Release/w32-pthreads.lib and object C:/Users/er
+  den/Documents/obs-studio/build_x64/deps/w32-pthreads/Release/w32-pthreads.exp
+  Generating code
+  json11.vcxproj -> C:\Users\erden\Documents\obs-studio\build_x64\frontend\json11\json11.dir\Release\json11.lib
+  Finished generating code
+  gl-capture.c
+  graphics-hook.c
+  vulkan-capture.c
+  pipe-windows.c
+  obfuscate.c
+  w32-pthreads.vcxproj -> C:\Users\erden\Documents\obs-studio\build_x64\deps\w32-pthreads\Release\w32-pthreads.dll
+  Copy w32-pthreads to destination
+  Building Custom Rule C:/Users/erden/Documents/obs-studio/libobs/CMakeLists.txt
+  obs-hevc.c
+  obs-audio-controls.c
+  obs-audio.c
+  obs-av1.c
+  obs-avc.c
+  obs-canvas.c
+  obs-display.c
+  obs-encoder.c
+  obs-hotkey-name-map.c
+  obs-hotkey.c
+  obs-missing-files.c
+  obs-module.c
+  obs-nal.c
+  obs-output-delay.c
+  obs-output.c
+  obs-properties.c
+  obs-scene.c
+  obs-service.c
+  obs-source-deinterlace.c
+  obs-source-transition.c
+  obs-source.c
+  obs-video-gpu-encode.c
+  obs-video.c
+  obs-view.c
+  obs.c
+  array-serializer.c
+  base.c
+  bitstream.c
+  bmem.c
+  buffered-file-serializer.c
+  cf-lexer.c
+  cf-parser.c
+  config-file.c
+  crc32.c
+  dstr.c
+  file-serializer.c
+  lexer.c
+  pipe.c
+  platform.c
+  profiler.c
+  source-profiler.c
+  task.c
+  text-lookup.c
+  utf8.c
+     Creating library C:/Users/erden/Documents/obs-studio/build_x64/plugins/win-capture/graphics-hook/Release/graphics-hook64.lib and
+   object C:/Users/erden/Documents/obs-studio/build_x64/plugins/win-capture/graphics-hook/Release/graphics-hook64.exp
+  Generating code
+  calldata.c
+  decl.c
+  proc.c
+  signal.c
+  audio-io.c
+  audio-resampler-ffmpeg.c
+  format-conversion.c
+  media-remux.c
+  video-fourcc.c
+  video-frame.c
+  video-io.c
+  video-matrices.c
+  video-scaler-ffmpeg.c
+  axisang.c
+  bounds.c
+  effect-parser.c
+  effect.c
+  graphics-ffmpeg.c
+  graphics-imports.c
+  graphics.c
+  Finished generating code
+  image-file.c
+  libnsgif.c
+  math-extra.c
+  matrix3.c
+  matrix4.c
+  plane.c
+  quat.c
+  shader-parser.c
+  texture-render.c
+  vec2.c
+  vec3.c
+  vec4.c
+  wasapi-enum-devices.c
+  wasapi-monitoring-available.c
+  wasapi-output.c
+  obs-windows.c
+  pipe-windows.c
+  platform-windows.c
+  threading-windows.c
+  device-enum.c
+  graphics-hook.vcxproj -> C:\Users\erden\Documents\obs-studio\build_x64\plugins\win-capture\graphics-hook\Release\graphics-hook64.dl
+  l
+  window-helpers.c
+  obfuscate.c
+  Build x86 graphics-hook
+  MSBuild version 18.4.0+6e61e96ac for .NET Framework
+
+  obs-data.c
+    1>Checking Build System
+  obs-win-crash-handler.c
+    Building Custom Rule C:/Users/erden/Documents/obs-studio/plugins/win-capture/graphics-hook/CMakeLists.txt
+    d3d10-capture.cpp
+    d3d11-capture.cpp
+    d3d12-capture.cpp
+    d3d8-capture.cpp
+    d3d9-capture.cpp
+    dxgi-capture.cpp
+     Creating library C:/Users/erden/Documents/obs-studio/build_x64/libobs/Release/obs.lib and object C:/Users/erden/Documents/obs-st
+  udio/build_x64/libobs/Release/obs.exp
+  Generating code
+    gl-capture.c
+    graphics-hook.c
+    vulkan-capture.c
+    pipe-windows.c
+    obfuscate.c
+       Creating library C:/Users/erden/Documents/obs-studio/build_x86/plugins/win-capture/graphics-hook/Release/graphics-hook32.lib a
+  nd object C:/Users/erden/Documents/obs-studio/build_x86/plugins/win-capture/graphics-hook/Release/graphics-hook32.exp
+    Generating code
+    Finished generating code
+    graphics-hook.vcxproj -> C:\Users\erden\Documents\obs-studio\build_x86\plugins\win-capture\graphics-hook\Release\graphics-hook32.
+  dll
+  Copy graphics-hook resource C:/Users/erden/Documents/obs-studio/plugins/win-capture/graphics-hook/obs-vulkan64.json to library dire
+  ctory
+  Copy graphics-hook resource C:/Users/erden/Documents/obs-studio/plugins/win-capture/graphics-hook/obs-vulkan32.json to library dire
+  ctory
+  Copy graphics-hook (x86) to destination
+  Copy graphics-hook to destination
+  Building Custom Rule C:/Users/erden/Documents/obs-studio/plugins/win-capture/inject-helper/CMakeLists.txt
+  Building Custom Rule C:/Users/erden/Documents/obs-studio/plugins/win-capture/get-graphics-offsets/CMakeLists.txt
+  inject-helper.c
+  inject-library.c
+  d3d8-offsets.cpp
+  obfuscate.c
+  d3d9-offsets.cpp
+  dxgi-offsets.cpp
+  Generating code
+  Finished generating code
+  get-graphics-offsets.c
+  Finished generating code
+  inject-helper.vcxproj -> C:\Users\erden\Documents\obs-studio\build_x64\plugins\win-capture\inject-helper\Release\inject-helper64.ex
+  e
+  Build x86 inject-helper
+  MSBuild version 18.4.0+6e61e96ac for .NET Framework
+
+  Generating code
+  Finished generating code
+  get-graphics-offsets.vcxproj -> C:\Users\erden\Documents\obs-studio\build_x64\plugins\win-capture\get-graphics-offsets\Release\get-
+  graphics-offsets64.exe
+  Build x86 get-graphics-offsets
+    Building Custom Rule C:/Users/erden/Documents/obs-studio/plugins/win-capture/inject-helper/CMakeLists.txt
+  MSBuild version 18.4.0+6e61e96ac for .NET Framework
+    inject-helper.c
+    inject-library.c
+    obfuscate.c
+
+    Building Custom Rule C:/Users/erden/Documents/obs-studio/plugins/win-capture/get-graphics-offsets/CMakeLists.txt
+    Generating code
+    Finished generating code
+    d3d8-offsets.cpp
+    d3d9-offsets.cpp
+    dxgi-offsets.cpp
+    inject-helper.vcxproj -> C:\Users\erden\Documents\obs-studio\build_x86\plugins\win-capture\inject-helper\Release\inject-helper32.
+  exe
+  Copy inject-helper (x86) to destination
+  Copy inject-helper to destination
+  libobs.vcxproj -> C:\Users\erden\Documents\obs-studio\build_x64\libobs\Release\obs.dll
+  Copy libobs to destination
+  Copy libobs resources to data directory
+    get-graphics-offsets.c
+  Automatic MOC and UIC for target obs-vst
+  Building Custom Rule C:/Users/erden/Documents/obs-studio/plugins/rtmp-services/CMakeLists.txt
+  Building Custom Rule C:/Users/erden/Documents/obs-studio/plugins/obs-webrtc/CMakeLists.txt
+  Building Custom Rule C:/Users/erden/Documents/obs-studio/shared/bpm/CMakeLists.txt
+  Building Custom Rule C:/Users/erden/Documents/obs-studio/frontend/api/CMakeLists.txt
+  bpm.c
+  Building Custom Rule C:/Users/erden/Documents/obs-studio/plugins/obs-transitions/CMakeLists.txt
+  rtmp-common.c
+  rtmp-custom.c
+  rtmp-services-main.c
+  amazon-ivs.c
+  Building Custom Rule C:/Users/erden/Documents/obs-studio/shared/opts-parser/CMakeLists.txt
+  dacast.c
+  obs-webrtc.cpp
+  whip-output.cpp
+  nimotv.c
+  service-ingest.c
+  showroom.c
+  Building Custom Rule C:/Users/erden/Documents/obs-studio/plugins/win-dshow/CMakeLists.txt
+  whip-service.cpp
+  obs-frontend-api.cpp
+  twitch.c
+  file-updater.c
+  dshow-plugin.cpp
+  win-dshow-encoder.cpp
+  win-dshow.cpp
+  capture-filter.cpp
+  device-vendor.cpp
+  device.cpp
+  dshow-base.cpp
+  dshow-demux.cpp
+    Generating code
+  opts-parser.c
+  obs-transitions.c
+  transition-cut.c
+  transition-fade-to-color.c
+  transition-fade.c
+  transition-luma-wipe.c
+  transition-slide.c
+    Finished generating code
+  transition-stinger.c
+  transition-swipe.c
+  Building Custom Rule C:/Users/erden/Documents/obs-studio/plugins/vlc-video/CMakeLists.txt
+  dshow-encoded-device.cpp
+  dshow-enum.cpp
+  Building Custom Rule C:/Users/erden/Documents/obs-studio/plugins/obs-vst/CMakeLists.txt
+  opts-parser.vcxproj -> C:\Users\erden\Documents\obs-studio\build_x64\shared\opts-parser\opts-parser.dir\Release\opts-parser.lib
+  bpm.vcxproj -> C:\Users\erden\Documents\obs-studio\build_x64\plugins\obs-outputs\bpm\bpm.dir\Release\bpm.lib
+     Creating library C:/Users/erden/Documents/obs-studio/build_x64/frontend/api/Release/obs-frontend-api.lib and object C:/Users/erd
+  en/Documents/obs-studio/build_x64/frontend/api/Release/obs-frontend-api.exp
+  Generating code
+  dshow-formats.cpp
+     Creating library C:/Users/erden/Documents/obs-studio/build_x64/plugins/rtmp-services/Release/rtmp-services.lib and object C:/Use
+  rs/erden/Documents/obs-studio/build_x64/plugins/rtmp-services/Release/rtmp-services.exp
+  Building Custom Rule C:/Users/erden/Documents/obs-studio/plugins/obs-filters/CMakeLists.txt
+  dshow-media-type.cpp
+  Generating code
+  dshowcapture.cpp
+    get-graphics-offsets.vcxproj -> C:\Users\erden\Documents\obs-studio\build_x86\plugins\win-capture\get-graphics-offsets\Release\ge
+  t-graphics-offsets32.exe
+  Finished generating code
+  dshowencode.cpp
+  encoder.cpp
+  Finished generating code
+  log.cpp
+  output-filter.cpp
+  vlc-video-plugin.c
+  vlc-video-source.c
+  EGAVResult.cpp
+  rtmp-services.vcxproj -> C:\Users\erden\Documents\obs-studio\build_x64\plugins\rtmp-services\Release\rtmp-services.dll
+  EditorWidget-win.cpp
+  VSTPlugin-win.cpp
+  EditorWidget.cpp
+  Building Custom Rule C:/Users/erden/Documents/obs-studio/plugins/text-freetype2/CMakeLists.txt
+  obs-vst.cpp
+  VSTPlugin.cpp
+  mocs_compilation_Release.cpp
+  ElgatoUVCDevice.cpp
+  obs-frontend-api.vcxproj -> C:\Users\erden\Documents\obs-studio\build_x64\frontend\api\Release\obs-frontend-api.dll
+  EGAVHIDImplementation.cpp
+  async-delay-filter.c
+  chroma-key-filter.c
+  color-correction-filter.c
+  color-grade-filter.c
+  Copy get-graphics-offsets (x86) to destination
+  color-key-filter.c
+  compressor-filter.c
+  crop-filter.c
+  eq-filter.c
+  DriverInterface.cpp
+  expander-filter.c
+  gain-filter.c
+  gpu-delay.c
+  hdr-tonemap-filter.c
+  Copy rtmp-services to destination
+  invert-audio-polarity.c
+  limiter-filter.c
+  Copy obs-frontend-api to destination
+  luma-key-filter.c
+  mask-filter.c
+  noise-gate-filter.c
+  obs-filters.c
+  scale-filter.c
+  scroll-filter.c
+  sharpness-filter.c
+  noise-suppress-filter.c
+     Creating library C:/Users/erden/Documents/obs-studio/build_x64/plugins/obs-webrtc/Release/obs-webrtc.lib and object C:/Users/erd
+  en/Documents/obs-studio/build_x64/plugins/obs-webrtc/Release/obs-webrtc.exp
+  Generating code
+  find-font.c
+  find-font-windows.c
+  obs-convenience.c
+  text-freetype2.c
+  text-functionality.c
+     Creating library C:/Users/erden/Documents/obs-studio/build_x64/plugins/obs-transitions/Release/obs-transitions.lib and object C:
+  /Users/erden/Documents/obs-studio/build_x64/plugins/obs-transitions/Release/obs-transitions.exp
+  Generating code
+  Finished generating code
+  Building Custom Rule C:/Users/erden/Documents/obs-studio/plugins/obs-text/CMakeLists.txt
+  Finished generating code
+  Copy get-graphics-offsets to destination
+  obs-transitions.vcxproj -> C:\Users\erden\Documents\obs-studio\build_x64\plugins\obs-transitions\Release\obs-transitions.dll
+     Creating library C:/Users/erden/Documents/obs-studio/build_x64/plugins/vlc-video/Release/vlc-video.lib and object C:/Users/erden
+  /Documents/obs-studio/build_x64/plugins/vlc-video/Release/vlc-video.exp
+  Copy rtmp-services resources to data directory
+     Creating library C:/Users/erden/Documents/obs-studio/build_x64/plugins/obs-filters/Release/obs-filters.lib and object C:/Users/e
+  rden/Documents/obs-studio/build_x64/plugins/obs-filters/Release/obs-filters.exp
+  Generating code
+  Generating code
+  Copy obs-transitions to destination
+  Building Custom Rule C:/Users/erden/Documents/obs-studio/plugins/image-source/CMakeLists.txt
+  obs-text.cpp
+  Finished generating code
+  ffmpeg-decode.c
+  tiny-nv12-scale.c
+  shared-memory-queue.c
+  Finished generating code
+     Creating library C:/Users/erden/Documents/obs-studio/build_x64/plugins/text-freetype2/Release/text-freetype2.lib and object C:/U
+  sers/erden/Documents/obs-studio/build_x64/plugins/text-freetype2/Release/text-freetype2.exp
+  Generating code
+  Automatic MOC and UIC for target decklink-captions
+  1>Generate idl files
+  Automatic MOC and UIC for target decklink-output-ui
+  Copy obs-transitions resources to data directory
+  Microsoft (R) 32b/64b MIDL Compiler Version 8.01.0628
+  Copyright (c) Microsoft Corporation. All rights reserved.
+  Building Custom Rule C:/Users/erden/Documents/obs-studio/plugins/win-wasapi/CMakeLists.txt
+  color-source.c
+  image-source.c
+  obs-slideshow.c
+  obs-slideshow-mk2.c
+  obs-filters.vcxproj -> C:\Users\erden\Documents\obs-studio\build_x64\plugins\obs-filters\Release\obs-filters.dll
+  Finished generating code
+  64 bit Processing C:\Users\erden\Documents\obs-studio\plugins\decklink\win\decklink-sdk\DeckLinkAPI.idl
+  DeckLinkAPI.idl
+  64 bit Processing C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\um\unknwn.idl
+  unknwn.idl
+  64 bit Processing C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\wtypes.idl
+  wtypes.idl
+  64 bit Processing C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\wtypesbase.idl
+  wtypesbase.idl
+  64 bit Processing C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\basetsd.h
+  win-wasapi.cpp
+  wasapi-notify.cpp
+  enum-wasapi.cpp
+  plugin-main.cpp
+  basetsd.h
+  64 bit Processing C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\guiddef.h
+  guiddef.h
+  64 bit Processing C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\um\oaidl.idl
+  Building Custom Rule C:/Users/erden/Documents/obs-studio/plugins/aja/CMakeLists.txt
+  oaidl.idl
+     Creating library C:/Users/erden/Documents/obs-studio/build_x64/plugins/win-dshow/Release/win-dshow.lib and object C:/Users/erden
+  /Documents/obs-studio/build_x64/plugins/win-dshow/Release/win-dshow.exp
+  Generating code
+  64 bit Processing C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\um\objidl.idl
+  objidl.idl
+  64 bit Processing C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\um\oaidl.acf
+  oaidl.acf
+  Building Custom Rule C:/Users/erden/Documents/obs-studio/plugins/obs-qsv11/CMakeLists.txt
+  1>
+  Copy obs-filters to destination
+  Copy obs-filters resources to data directory
+  Building Custom Rule C:/Users/erden/Documents/obs-studio/plugins/decklink/CMakeLists.txt
+  aja-card-manager.cpp
+  aja-common.cpp
+  aja-presets.cpp
+  aja-props.cpp
+  aja-routing.cpp
+  aja-vpid-data.cpp
+  aja-widget-io.cpp
+  common_directx11.cpp
+  common_utils_windows.cpp
+  common_utils.cpp
+  QSV_Encoder.cpp
+  QSV_Encoder_Internal.cpp
+  1>
+  Building Custom Rule C:/Users/erden/Documents/obs-studio/frontend/plugins/decklink-captions/CMakeLists.txt
+  Automatic MOC and UIC for target obs-websocket
+  Building Custom Rule C:/Users/erden/Documents/obs-studio/frontend/plugins/decklink-output-ui/CMakeLists.txt
+     Creating library C:/Users/erden/Documents/obs-studio/build_x64/plugins/win-wasapi/Release/win-wasapi.lib and object C:/Users/erd
+  en/Documents/obs-studio/build_x64/plugins/win-wasapi/Release/win-wasapi.exp
+  Generating code
+  platform.cpp
+  Finished generating code
+  decklink-device-discovery.cpp
+  decklink-device-instance.cpp
+  decklink-device-mode.cpp
+  decklink-device.cpp
+  decklink-devices.cpp
+  decklink-output.cpp
+  decklink-source.cpp
+  Finished generating code
+  decklink-captions.cpp
+  mocs_compilation_Release.cpp
+  DecklinkBase.cpp
+  DecklinkInput.cpp
+  DecklinkOutput.cpp
+  OBSVideoFrame.cpp
+  win-wasapi.vcxproj -> C:\Users\erden\Documents\obs-studio\build_x64\plugins\win-wasapi\Release\win-wasapi.dll
+  plugin-main.cpp
+  util.cpp
+  win-dshow.vcxproj -> C:\Users\erden\Documents\obs-studio\build_x64\plugins\win-dshow\Release\win-dshow.dll
+  DecklinkOutputUI.cpp
+  decklink-ui-main.cpp
+  double-slider.cpp
+  Building Custom Rule C:/Users/erden/Documents/obs-studio/plugins/nv-filters/CMakeLists.txt
+  Copy win-wasapi to destination
+  properties-view.cpp
+  spinbox-ignorewheel.cpp
+  qt-wrappers.cpp
+  plain-text-edit.cpp
+  vertical-scroll-area.cpp
+     Creating library C:/Users/erden/Documents/obs-studio/build_x64/plugins/image-source/Release/image-source.lib and object C:/Users
+  /erden/Documents/obs-studio/build_x64/plugins/image-source/Release/image-source.exp
+  Generating code
+  Finished generating code
+  Copy win-dshow to destination
+  1>obs-scripting - generating Luajit SWIG interface headers
+  2>obs-scripting - generating Python 3 SWIG interface headers
+  1>Automatic RCC for src/forms/resources.qrc
+  nvidia-audiofx-filter.c
+  nvidia-videofx-filter.c
+  nv-filters.c
+  slider-ignorewheel.cpp
+  IconLabel.cpp
+  Copy win-wasapi resources to data directory
+  mocs_compilation_Release.cpp
+  Building Custom Rule C:/Users/erden/Documents/obs-studio/plugins/obs-websocket/CMakeLists.txt
+  Copy win-dshow resources to data directory
+  Building Custom Rule C:/Users/erden/Documents/obs-studio/shared/obs-scripting/CMakeLists.txt
+  obs-qsv11-plugin-main.c
+  obs-qsv11.c
+     Creating library C:/Users/erden/Documents/obs-studio/build_x64/frontend/plugins/decklink-captions/Release/decklink-captions.lib
+  and object C:/Users/erden/Documents/obs-studio/build_x64/frontend/plugins/decklink-captions/Release/decklink-captions.exp
+  Generating code
+  Building Custom Rule C:/Users/erden/Documents/obs-studio/libobs-winrt/CMakeLists.txt
+  Finished generating code
+  image-source.vcxproj -> C:\Users\erden\Documents\obs-studio\build_x64\plugins\image-source\Release\image-source.dll
+  Config.cpp
+  ConnectInfo.cpp
+  SettingsDialog.cpp
+  obs-websocket.cpp
+  WebSocketApi.cpp
+  WebSocketServer.cpp
+  WebSocketServer_Protocol.cpp
+  obs-scripting-lua-frontend.c
+  obs-scripting-lua-source.c
+  EventHandler.cpp
+  obs-scripting-lua.c
+  obs-scripting-python-frontend.c
+  obs-scripting-python-import.c
+  obs-scripting-python.c
+  obs-scripting-logging.c
+  obs-scripting.c
+  text-freetype2.vcxproj -> C:\Users\erden\Documents\obs-studio\build_x64\plugins\text-freetype2\Release\text-freetype2.dll
+  audio-repack.c
+  DeckLinkAPI_i.c
+  decklink-captions.vcxproj -> C:\Users\erden\Documents\obs-studio\build_x64\frontend\plugins\decklink-captions\Release\decklink-capt
+  ions.dll
+     Creating library C:/Users/erden/Documents/obs-studio/build_x64/plugins/obs-vst/Release/obs-vst.lib and object C:/Users/erden/Doc
+  uments/obs-studio/build_x64/plugins/obs-vst/Release/obs-vst.exp
+  Generating code
+  cmake_pch.cxx
+  Finished generating code
+  aja-support.vcxproj -> C:\Users\erden\Documents\obs-studio\build_x64\plugins\aja\aja-support.dir\Release\aja-support.lib
+  Copy image-source to destination
+  Copy text-freetype2 to destination
+  EventHandler_Canvases.cpp
+  Building Custom Rule C:/Users/erden/Documents/obs-studio/plugins/win-capture/CMakeLists.txt
+  Copy decklink-captions to destination
+     Creating library C:/Users/erden/Documents/obs-studio/build_x64/plugins/obs-qsv11/Release/obs-qsv11.lib and object C:/Users/erden
+  /Documents/obs-studio/build_x64/plugins/obs-qsv11/Release/obs-qsv11.exp
+  Generating code
+     Creating library C:/Users/erden/Documents/obs-studio/build_x64/plugins/nv-filters/Release/nv-filters.lib and object C:/Users/erd
+  en/Documents/obs-studio/build_x64/plugins/nv-filters/Release/nv-filters.exp
+  Generating code
+  EventHandler_Config.cpp
+  Finished generating code
+  EventHandler_Filters.cpp
+  Building Custom Rule C:/Users/erden/Documents/obs-studio/libobs-d3d11/CMakeLists.txt
+  EventHandler_General.cpp
+  Finished generating code
+  app-helpers.c
+  EventHandler_Inputs.cpp
+  audio-helpers.c
+  compat-helpers.c
+  cursor-capture.c
+  dc-capture.c
+  duplicator-monitor-capture.c
+  game-capture-file-init.c
+  game-capture.c
+     Creating library C:/Users/erden/Documents/obs-studio/build_x64/frontend/plugins/decklink-output-ui/Release/decklink-output-ui.li
+  b and object C:/Users/erden/Documents/obs-studio/build_x64/frontend/plugins/decklink-output-ui/Release/decklink-output-ui.exp
+  EventHandler_MediaInputs.cpp
+  Generating code
+  obs-qsv11.vcxproj -> C:\Users\erden\Documents\obs-studio\build_x64\plugins\obs-qsv11\Release\obs-qsv11.dll
+  load-graphics-offsets.c
+  Copy image-source resources to data directory
+  monitor-capture.c
+  nt-stuff.c
+  plugin-main.c
+  window-capture.c
+  file-updater.c
+  EventHandler_Outputs.cpp
+  inject-library.c
+  Copy text-freetype2 resources to data directory
+  obfuscate.c
+  Copy decklink-captions resources to data directory
+  pipe-windows.c
+  EventHandler_SceneItems.cpp
+  EventHandler_Scenes.cpp
+  EventHandler_Transitions.cpp
+  EventHandler_Ui.cpp
+  d3d11-duplicator.cpp
+  d3d11-indexbuffer.cpp
+  d3d11-rebuild.cpp
+  d3d11-samplerstate.cpp
+  d3d11-shader.cpp
+  d3d11-shaderprocessor.cpp
+  d3d11-stagesurf.cpp
+  d3d11-subsystem.cpp
+  Finished generating code
+  RequestBatchHandler.cpp
+  d3d11-texture2d.cpp
+  d3d11-texture3d.cpp
+  d3d11-vertexbuffer.cpp
+  d3d11-zstencilbuffer.cpp
+  RequestHandler.cpp
+     Creating library C:/Users/erden/Documents/obs-studio/build_x64/plugins/win-capture/Release/win-capture.lib and object C:/Users/e
+  rden/Documents/obs-studio/build_x64/plugins/win-capture/Release/win-capture.exp
+  Generating code
+  RequestHandler_Canvases.cpp
+  RequestHandler_Config.cpp
+  Copy obs-qsv11 to destination
+  obs-vst.vcxproj -> C:\Users\erden\Documents\obs-studio\build_x64\plugins\obs-vst\Release\obs-vst.dll
+  decklink-output-ui.vcxproj -> C:\Users\erden\Documents\obs-studio\build_x64\frontend\plugins\decklink-output-ui\Release\decklink-ou
+  tput-ui.dll
+  Finished generating code
+  RequestHandler_Filters.cpp
+  RequestHandler_General.cpp
+  RequestHandler_Inputs.cpp
+  obs-webrtc.vcxproj -> C:\Users\erden\Documents\obs-studio\build_x64\plugins\obs-webrtc\Release\obs-webrtc.dll
+  win-capture.vcxproj -> C:\Users\erden\Documents\obs-studio\build_x64\plugins\win-capture\Release\win-capture.dll
+  cstrcache.cpp
+  RequestHandler_MediaInputs.cpp
+  Building Custom Rule C:/Users/erden/Documents/obs-studio/plugins/aja/CMakeLists.txt
+  Copy obs-vst to destination
+  RequestHandler_Outputs.cpp
+  Copy obs-qsv11 resources to data directory
+  Copy win-capture to destination
+  RequestHandler_Record.cpp
+  RequestHandler_SceneItems.cpp
+  RequestHandler_Scenes.cpp
+  Copy obs-webrtc to destination
+  nv-filters.vcxproj -> C:\Users\erden\Documents\obs-studio\build_x64\plugins\nv-filters\Release\nv-filters.dll
+  aja-output.cpp
+  aja-source.cpp
+  main.cpp
+  Copy nv-filters to destination
+  RequestHandler_Sources.cpp
+     Creating library C:/Users/erden/Documents/obs-studio/build_x64/libobs-d3d11/Release/libobs-d3d11.lib and object C:/Users/erden/D
+  ocuments/obs-studio/build_x64/libobs-d3d11/Release/libobs-d3d11.exp
+  Generating code
+  RequestHandler_Stream.cpp
+  Copy win-capture resources to data directory
+  RequestHandler_Transitions.cpp
+  RequestHandler_Ui.cpp
+  Request.cpp
+  RequestBatchRequest.cpp
+  Finished generating code
+  Copy obs-vst resources to data directory
+  RequestResult.cpp
+  Copy obs-webrtc resources to data directory
+  Copy nv-filters resources to data directory
+  Copy decklink-output-ui to destination
+  Compat.cpp
+  Crypto.cpp
+  Json.cpp
+  Obs.cpp
+  Obs_ActionHelper.cpp
+  Obs_ArrayHelper.cpp
+  libobs-d3d11.vcxproj -> C:\Users\erden\Documents\obs-studio\build_x64\libobs-d3d11\Release\libobs-d3d11.dll
+  Copy decklink-output-ui resources to data directory
+     Creating library C:/Users/erden/Documents/obs-studio/build_x64/plugins/decklink/Release/decklink.lib and object C:/Users/erden/D
+  ocuments/obs-studio/build_x64/plugins/decklink/Release/decklink.exp
+  Generating code
+  audio-repack.c
+  Obs_NumberHelper.cpp
+     Creating library C:/Users/erden/Documents/obs-studio/build_x64/plugins/obs-text/Release/obs-text.lib and object C:/Users/erden/D
+  ocuments/obs-studio/build_x64/plugins/obs-text/Release/obs-text.exp
+  Finished generating code
+  Generating code
+  Building Custom Rule C:/Users/erden/Documents/obs-studio/plugins/coreaudio-encoder/CMakeLists.txt
+  Obs_ObjectHelper.cpp
+  Obs_SearchHelper.cpp
+     Creating library C:/Users/erden/Documents/obs-studio/build_x64/shared/obs-scripting/Release/obs-scripting.lib and object C:/User
+  s/erden/Documents/obs-studio/build_x64/shared/obs-scripting/Release/obs-scripting.exp
+  Generating code
+  Copy libobs-d3d11 to destination
+  decklink.vcxproj -> C:\Users\erden\Documents\obs-studio\build_x64\plugins\decklink\Release\decklink.dll
+  Obs_StringHelper.cpp
+  Obs_VolumeMeter.cpp
+  Finished generating code
+  Platform.cpp
+  mocs_compilation_Release.cpp
+  qrc_resources_Release.cpp
+  encoder.cpp
+     Creating library C:/Users/erden/Documents/obs-studio/build_x64/plugins/aja/Release/aja.lib and object C:/Users/erden/Documents/o
+  bs-studio/build_x64/plugins/aja/Release/aja.exp
+  Generating code
+  Finished generating code
+  Building Custom Rule C:/Users/erden/Documents/obs-studio/plugins/obs-nvenc/CMakeLists.txt
+  Copy decklink to destination
+  obs-scripting.vcxproj -> C:\Users\erden\Documents\obs-studio\build_x64\shared\obs-scripting\Release\obs-scripting.dll
+  Building Custom Rule C:/Users/erden/Documents/obs-studio/plugins/obs-ffmpeg/CMakeLists.txt
+  Copy decklink resources to data directory
+  Copy obs-scripting to destination
+  Building Custom Rule C:/Users/erden/Documents/obs-studio/plugins/obs-x264/CMakeLists.txt
+  obs-text.vcxproj -> C:\Users\erden\Documents\obs-studio\build_x64\plugins\obs-text\Release\obs-text.dll
+  Copy obs-text to destination
+  Automatic MOC and UIC for target frontend-tools
+  Automatic MOC and UIC for target aja-output-ui
+  winrt-capture.cpp
+  winrt-dispatch.cpp
+     Creating library C:/Users/erden/Documents/obs-studio/build_x64/plugins/coreaudio-encoder/Release/coreaudio-encoder.lib and objec
+  t C:/Users/erden/Documents/obs-studio/build_x64/plugins/coreaudio-encoder/Release/coreaudio-encoder.exp
+  Generating code
+  nvenc-d3d11.c
+  cuda-helpers.c
+  nvenc-compat.c
+  nvenc-cuda.c
+  nvenc-helpers.c
+  nvenc-opts-parser.c
+  nvenc-properties.c
+  nvenc.c
+  Finished generating code
+  obs-nvenc.c
+  Finished generating code
+  Copy obs-text resources to data directory
+  coreaudio-encoder.vcxproj -> C:\Users\erden\Documents\obs-studio\build_x64\plugins\coreaudio-encoder\Release\coreaudio-encoder.dll
+     Creating library C:/Users/erden/Documents/obs-studio/build_x64/plugins/obs-nvenc/Release/obs-nvenc.lib and object C:/Users/erden
+  /Documents/obs-studio/build_x64/plugins/obs-nvenc/Release/obs-nvenc.exp
+  Generating code
+  aja.vcxproj -> C:\Users\erden\Documents\obs-studio\build_x64\plugins\aja\Release\aja.dll
+  Copy coreaudio-encoder to destination
+  Copy aja to destination
+  1>
+  1>Swig compile obspython.i for python
+  Copy coreaudio-encoder resources to data directory
+  Building Custom Rule C:/Users/erden/Documents/obs-studio/frontend/plugins/aja-output-ui/CMakeLists.txt
+  Copy aja resources to data directory
+  1>
+  Finished generating code
+  aja-ui-main.cpp
+  AJAOutputUI.cpp
+  double-slider.cpp
+  properties-view.cpp
+  spinbox-ignorewheel.cpp
+  qt-wrappers.cpp
+  plain-text-edit.cpp
+  vertical-scroll-area.cpp
+     Creating library C:/Users/erden/Documents/obs-studio/build_x64/libobs-winrt/Release/libobs-winrt.lib and object C:/Users/erden/D
+  ocuments/obs-studio/build_x64/libobs-winrt/Release/libobs-winrt.exp
+  Generating code
+  obs-ffmpeg-mpegts.c
+  obs-ffmpeg-audio-encoders.c
+  obs-ffmpeg-av1.c
+  obs-ffmpeg-openh264.c
+  obs-ffmpeg-hls-mux.c
+  obs-ffmpeg-mux.c
+  obs-ffmpeg-output.c
+  obs-ffmpeg-source.c
+  obs-ffmpeg-video-encoders.c
+  obs-ffmpeg.c
+  obs-x264.c
+  obs-x264-plugin-main.c
+  cache.c
+  decode.c
+  Building Custom Rule C:/Users/erden/Documents/obs-studio/frontend/plugins/frontend-tools/CMakeLists.txt
+  media-playback.c
+  media.c
+  obs-nvenc.vcxproj -> C:\Users\erden\Documents\obs-studio\build_x64\plugins\obs-nvenc\Release\obs-nvenc.dll
+  Finished generating code
+  slider-ignorewheel.cpp
+  1>Swig compile obslua.i for lua
+  IconLabel.cpp
+  Copy obs-nvenc to destination
+  mocs_compilation_Release.cpp
+  Building Custom Rule C:/Users/erden/Documents/obs-studio/shared/obs-scripting/obspython/CMakeLists.txt
+  Copy obs-nvenc resources to data directory
+  Building Custom Rule C:/Users/erden/Documents/obs-studio/shared/obs-scripting/obslua/CMakeLists.txt
+  libobs-winrt.vcxproj -> C:\Users\erden\Documents\obs-studio\build_x64\libobs-winrt\Release\libobs-winrt.dll
+  auto-scene-switcher-win.cpp
+  captions-handler.cpp
+  captions-mssapi-stream.cpp
+  captions-mssapi.cpp
+  captions.cpp
+  auto-scene-switcher.cpp
+  output-timer.cpp
+  scripts.cpp
+  obspythonPYTHON_wrap.c
+  obsluaLUA_wrap.c
+  double-slider.cpp
+  Copy libobs-winrt to destination
+     Creating library C:/Users/erden/Documents/obs-studio/build_x64/plugins/obs-websocket/Release/obs-websocket.lib and object C:/Use
+  rs/erden/Documents/obs-studio/build_x64/plugins/obs-websocket/Release/obs-websocket.exp
+  Generating code
+  cstrcache.cpp
+  properties-view.cpp
+  spinbox-ignorewheel.cpp
+  qt-wrappers.cpp
+     Creating library C:/Users/erden/Documents/obs-studio/build_x64/shared/obs-scripting/obspython/Release/obspython.lib and object C
+  :/Users/erden/Documents/obs-studio/build_x64/shared/obs-scripting/obspython/Release/obspython.exp
+  Generating code
+  cstrcache.cpp
+  plain-text-edit.cpp
+  vertical-scroll-area.cpp
+  slider-ignorewheel.cpp
+  IconLabel.cpp
+  mocs_compilation_Release.cpp
+     Creating library C:/Users/erden/Documents/obs-studio/build_x64/frontend/plugins/aja-output-ui/Release/aja-output-ui.lib and obje
+  ct C:/Users/erden/Documents/obs-studio/build_x64/frontend/plugins/aja-output-ui/Release/aja-output-ui.exp
+  Generating code
+  texture-amf.cpp
+     Creating library C:/Users/erden/Documents/obs-studio/build_x64/shared/obs-scripting/obslua/Release/obslua.lib and object C:/User
+  s/erden/Documents/obs-studio/build_x64/shared/obs-scripting/obslua/Release/obslua.exp
+  Generating code
+     Creating library C:/Users/erden/Documents/obs-studio/build_x64/plugins/obs-x264/Release/obs-x264.lib and object C:/Users/erden/D
+  ocuments/obs-studio/build_x64/plugins/obs-x264/Release/obs-x264.exp
+  Generating code
+  Finished generating code
+  frontend-tools.c
+  Building Custom Rule C:/Users/erden/Documents/obs-studio/shared/happy-eyeballs/CMakeLists.txt
+  Finished generating code
+     Creating library C:/Users/erden/Documents/obs-studio/build_x64/frontend/plugins/frontend-tools/Release/frontend-tools.lib and ob
+  ject C:/Users/erden/Documents/obs-studio/build_x64/frontend/plugins/frontend-tools/Release/frontend-tools.exp
+  Generating code
+  happy-eyeballs.c
+  aja-output-ui.vcxproj -> C:\Users\erden\Documents\obs-studio\build_x64\frontend\plugins\aja-output-ui\Release\aja-output-ui.dll
+  Copy aja-output-ui to destination
+  Copy aja-output-ui resources to data directory
+  Finished generating code
+  happy-eyeballs.vcxproj -> C:\Users\erden\Documents\obs-studio\build_x64\shared\happy-eyeballs\happy-eyeballs.dir\Release\happy-eyeb
+  alls.lib
+  obslua.vcxproj -> C:\Users\erden\Documents\obs-studio\build_x64\shared\obs-scripting\obslua\Release\obslua.dll
+  Finished generating code
+     Creating library C:/Users/erden/Documents/obs-studio/build_x64/plugins/obs-ffmpeg/Release/obs-ffmpeg.lib and object C:/Users/erd
+  en/Documents/obs-studio/build_x64/plugins/obs-ffmpeg/Release/obs-ffmpeg.exp
+  Generating code
+  Finished generating code
+  Copy obslua to destination
+  Finished generating code
+  obs-x264.vcxproj -> C:\Users\erden\Documents\obs-studio\build_x64\plugins\obs-x264\Release\obs-x264.dll
+  vlc-video.vcxproj -> C:\Users\erden\Documents\obs-studio\build_x64\plugins\vlc-video\Release\vlc-video.dll
+  frontend-tools.vcxproj -> C:\Users\erden\Documents\obs-studio\build_x64\frontend\plugins\frontend-tools\Release\frontend-tools.dll
+  Copy vlc-video to destination
+  obspython.vcxproj -> C:\Users\erden\Documents\obs-studio\build_x64\shared\obs-scripting\obspython\Release\_obspython.pyd
+  Copy frontend-tools to destination
+  Copy vlc-video resources to data directory
+  Copy obspython to destination
+  Copy frontend-tools resources to data directory
+  Finished generating code
+  Add obspython import module
+  obs-websocket.vcxproj -> C:\Users\erden\Documents\obs-studio\build_x64\plugins\obs-websocket\Release\obs-websocket.dll
+  Copy obs-x264 to destination
+  Copy obs-websocket to destination
+  Copy obs-x264 resources to data directory
+  Copy obs-websocket resources to data directory
+  obs-ffmpeg.vcxproj -> C:\Users\erden\Documents\obs-studio\build_x64\plugins\obs-ffmpeg\Release\obs-ffmpeg.dll
+  Copy obs-ffmpeg to destination
+  Copy obs-ffmpeg resources to data directory
+  Building Custom Rule C:/Users/erden/Documents/obs-studio/plugins/obs-outputs/CMakeLists.txt
+  rtmp-hevc.c
+  flv-mux.c
+  flv-output.c
+  amf.c
+  cencode.c
+  hashswf.c
+  log.c
+  md5.c
+  parseurl.c
+  rtmp.c
+  mp4-mux.c
+  mp4-output.c
+  net-if.c
+  null-output.c
+  obs-outputs.c
+  rtmp-av1.c
+  rtmp-stream.c
+  rtmp-windows.c
+     Creating library C:/Users/erden/Documents/obs-studio/build_x64/plugins/obs-outputs/Release/obs-outputs.lib and object C:/Users/e
+  rden/Documents/obs-studio/build_x64/plugins/obs-outputs/Release/obs-outputs.exp
+  Generating code
+  Finished generating code
+  obs-outputs.vcxproj -> C:\Users\erden\Documents\obs-studio\build_x64\plugins\obs-outputs\Release\obs-outputs.dll
+  Copy obs-outputs to destination
+  Copy obs-outputs resources to data directory
+  Automatic MOC for target idian
+  Building Custom Rule C:/Users/erden/Documents/obs-studio/plugins/obs-nvenc/obs-nvenc-test/CMakeLists.txt
+  Building Custom Rule C:/Users/erden/Documents/obs-studio/plugins/obs-ffmpeg/ffmpeg-mux/CMakeLists.txt
+  Building Custom Rule C:/Users/erden/Documents/obs-studio/plugins/obs-x264/CMakeLists.txt
+  Building Custom Rule C:/Users/erden/Documents/obs-studio/plugins/obs-qsv11/obs-qsv-test/CMakeLists.txt
+  Building Custom Rule C:/Users/erden/Documents/obs-studio/plugins/obs-ffmpeg/obs-amf-test/CMakeLists.txt
+  ffmpeg-mux.c
+  obs-nvenc-test.cpp
+  obs-x264-test.c
+  obs-amf-test.cpp
+  obs-qsv-test.cpp
+  Building Custom Rule C:/Users/erden/Documents/obs-studio/frontend/updater/CMakeLists.txt
+  Building Custom Rule C:/Users/erden/Documents/obs-studio/libobs-opengl/CMakeLists.txt
+  Generating code
+  Generating code
+  Finished generating code
+  obs-x264-test.vcxproj -> C:\Users\erden\Documents\obs-studio\build_x64\plugins\obs-x264\Release\obs-x264-test.exe
+  gl-windows.c
+  gl-helpers.c
+  gl-indexbuffer.c
+  gl-shader.c
+  gl-shaderparser.c
+  gl-stagesurf.c
+  gl-subsystem.c
+  Finished generating code
+  hash.cpp
+  gl-texture2d.c
+  helpers.cpp
+  http.cpp
+  patch.cpp
+  Building Custom Rule C:/Users/erden/Documents/obs-studio/shared/qt/idian/CMakeLists.txt
+  updater.cpp
+  gl-texture3d.c
+  gl-texturecube.c
+  gl-vertexbuffer.c
+  gl-zstencil.c
+  obs-ffmpeg-mux.vcxproj -> C:\Users\erden\Documents\obs-studio\build_x64\plugins\obs-ffmpeg\ffmpeg-mux\Release\obs-ffmpeg-mux.exe
+     Creating library C:/Users/erden/Documents/obs-studio/build_x64/plugins/obs-ffmpeg/obs-amf-test/Release/obs-amf-test.lib and obje
+  ct C:/Users/erden/Documents/obs-studio/build_x64/plugins/obs-ffmpeg/obs-amf-test/Release/obs-amf-test.exp
+  Generating code
+     Creating library C:/Users/erden/Documents/obs-studio/build_x64/plugins/obs-qsv11/obs-qsv-test/Release/obs-qsv-test.lib and objec
+  t C:/Users/erden/Documents/obs-studio/build_x64/plugins/obs-qsv11/obs-qsv-test/Release/obs-qsv-test.exp
+  Copy obs-ffmpeg-mux to destination
+  Generating code
+  Generating code
+  Finished generating code
+  Finished generating code
+  CheckBox.cpp
+  ComboBox.cpp
+  DoubleSpinBox.cpp
+  SpinBox.cpp
+  ToggleSwitch.cpp
+  StateEventFilter.cpp
+  Utils.cpp
+  Group.cpp
+     Creating library C:/Users/erden/Documents/obs-studio/build_x64/libobs-opengl/Release/libobs-opengl.lib and object C:/Users/erden
+  /Documents/obs-studio/build_x64/libobs-opengl/Release/libobs-opengl.exp
+  Generating code
+  obs-qsv-test.vcxproj -> C:\Users\erden\Documents\obs-studio\build_x64\plugins\obs-qsv11\obs-qsv-test\Release\obs-qsv-test.exe
+  Finished generating code
+  obs-amf-test.vcxproj -> C:\Users\erden\Documents\obs-studio\build_x64\plugins\obs-ffmpeg\obs-amf-test\Release\obs-amf-test.exe
+  Copy obs-qsv-test to destination
+  obs-nvenc-test.vcxproj -> C:\Users\erden\Documents\obs-studio\build_x64\plugins\obs-nvenc\obs-nvenc-test\Release\obs-nvenc-test.exe
+  Copy obs-amf-test to destination
+  PropertiesList.cpp
+  Copy obs-nvenc-test to destination
+  Row.cpp
+  mocs_compilation_Release.cpp
+  init-hook-files.c
+  Finished generating code
+  libobs-opengl.vcxproj -> C:\Users\erden\Documents\obs-studio\build_x64\libobs-opengl\Release\libobs-opengl.dll
+  Copy libobs-opengl to destination
+  Generating code
+  idian.vcxproj -> C:\Users\erden\Documents\obs-studio\build_x64\shared\qt\idian\Release\idian.lib
+  Automatic MOC and UIC for target obs-studio
+  AutoUic: C:\Users\erden\Documents\obs-studio\frontend\forms\OBSBasicSettings.ui: Warning: The name 'verticalLayout_35' (QVBoxLayout
+  ) is already in use, defaulting to 'verticalLayout_351'.
+  Finished generating code
+  1>
+  2>Automatic RCC for forms/obs.qrc
+  Building Custom Rule C:/Users/erden/Documents/obs-studio/frontend/CMakeLists.txt
+  updater.vcxproj -> C:\Users\erden\Documents\obs-studio\build_x64\frontend\updater\Release\updater.exe
+  AbsoluteSlider.cpp
+  AccessibleAlignmentCell.cpp
+  AccessibleAlignmentSelector.cpp
+  AlignmentSelector.cpp
+  ApplicationAudioCaptureToolbar.cpp
+  AudioCaptureToolbar.cpp
+  BrowserToolbar.cpp
+  ColorSourceToolbar.cpp
+  ComboSelectToolbar.cpp
+  DeviceCaptureToolbar.cpp
+  DisplayCaptureToolbar.cpp
+  FocusList.cpp
+  GameCaptureToolbar.cpp
+  ImageSourceToolbar.cpp
+  MediaControls.cpp
+  MenuButton.cpp
+  MenuCheckBox.cpp
+  Multiview.cpp
+  OBSAdvAudioCtrl.cpp
+  OBSPreviewScalingComboBox.cpp
+  OBSPreviewScalingLabel.cpp
+  OBSSourceLabel.cpp
+  SceneTree.cpp
+  SourceToolbar.cpp
+  SourceTree.cpp
+  SourceTreeDelegate.cpp
+  SourceTreeItem.cpp
+  SourceTreeModel.cpp
+  TextSourceToolbar.cpp
+  UIValidation.cpp
+  UrlPushButton.cpp
+  VisibilityItemDelegate.cpp
+  VisibilityItemWidget.cpp
+  VolumeAccessibleInterface.cpp
+  VolumeControl.cpp
+  VolumeMeter.cpp
+  VolumeName.cpp
+  VolumeSlider.cpp
+  WindowCaptureToolbar.cpp
+  LogUploadDialog.cpp
+  NameDialog.cpp
+  OAuthLogin.cpp
+  OBSAbout.cpp
+  OBSBasicAdvAudio.cpp
+  OBSBasicFilters.cpp
+  OBSBasicInteraction.cpp
+  OBSBasicProperties.cpp
+  OBSBasicSourceSelect.cpp
+  OBSBasicTransform.cpp
+  OBSBasicVCamConfig.cpp
+  OBSLogViewer.cpp
+  OBSMissingFiles.cpp
+  OBSRemux.cpp
+  OBSWhatsNew.cpp
+  OBSDock.cpp
+  ImporterEntryPathItemDelegate.cpp
+  ImporterModel.cpp
+  OBSImporter.cpp
+  classic.cpp
+  importers.cpp
+  sl.cpp
+  studio.cpp
+  xsplit.cpp
+  PluginManager.cpp
+  PluginManagerWindow.cpp
+  Rect.cpp
+  SceneCollection.cpp
+  Auth.cpp
+  AuthListener.cpp
+  OAuth.cpp
+  OBSBasicSettings_A11y.cpp
+  OBSBasicSettings_Appearance.cpp
+  OBSBasicSettings_Stream.cpp
+  OBSBasicSettings.cpp
+  OBSHotkeyEdit.cpp
+  OBSHotkeyLabel.cpp
+  OBSHotkeyWidget.cpp
+  AdvancedOutput.cpp
+  BasicOutputHandler.cpp
+  CrashHandler.cpp
+  FFmpegCodec.cpp
+  FFmpegFormat.cpp
+  GoLiveAPI_CensoredJson.cpp
+  GoLiveAPI_Network.cpp
+  GoLiveAPI_PostData.cpp
+  MissingFilesModel.cpp
+  MissingFilesPathItemDelegate.cpp
+  MultitrackVideoError.cpp
+  MultitrackVideoOutput.cpp
+  OBSCanvas.cpp
+  OBSProxyStyle.cpp
+  OBSTranslator.cpp
+  PreviewProgramSizeObserver.cpp
+  QuickTransition.cpp
+  RemoteTextThread.cpp
+  RemuxEntryPathItemDelegate.cpp
+  RemuxQueueModel.cpp
+  RemuxWorker.cpp
+  SceneRenameDelegate.cpp
+  ScreenshotObj.cpp
+  SimpleOutput.cpp
+  audio-encoders.cpp
+  item-widget-helpers.cpp
+  undo_stack.cpp
+  AudioMixer.cpp
+  ColorSelect.cpp
+  OBSBasic.cpp
+  OBSBasic_Browser.cpp
+  OBSBasic_Canvases.cpp
+  OBSBasic_Clipboard.cpp
+  OBSBasic_ContextToolbar.cpp
+  OBSBasic_Docks.cpp
+  OBSBasic_Dropfiles.cpp
+  OBSBasic_Hotkeys.cpp
+  OBSBasic_Icons.cpp
+  OBSBasic_MainControls.cpp
+  OBSBasic_OutputHandler.cpp
+  OBSBasic_Preview.cpp
+  OBSBasic_Profiles.cpp
+  OBSBasic_Projectors.cpp
+  OBSBasic_Recording.cpp
+  OBSBasic_ReplayBuffer.cpp
+  OBSBasic_SceneCollections.cpp
+  OBSBasic_SceneItems.cpp
+  OBSBasic_Scenes.cpp
+  OBSBasic_Screenshots.cpp
+  OBSBasic_Service.cpp
+  OBSBasic_StatusBar.cpp
+  OBSBasic_Streaming.cpp
+  OBSBasic_StudioMode.cpp
+  OBSBasic_SysTray.cpp
+  OBSBasic_Transitions.cpp
+  OBSBasic_Updater.cpp
+  OBSBasic_VirtualCam.cpp
+  OBSBasic_YouTube.cpp
+  OBSBasicControls.cpp
+  OBSBasicPreview.cpp
+  OBSBasicStats.cpp
+  OBSBasicStatusBar.cpp
+  OBSProjector.cpp
+  OBSQTDisplay.cpp
+  StatusBarWidget.cpp
+  AutoConfig.cpp
+  AutoConfigStartPage.cpp
+  AutoConfigStreamPage.cpp
+  AutoConfigTestPage.cpp
+  AutoConfigVideoPage.cpp
+  obs-main.cpp
+  OBSStudioAPI.cpp
+  OBSApp.cpp
+  OBSApp_Themes.cpp
+  OBSUpdate.cpp
+  CrashHandler_Windows.cpp
+  NativeEventFilter_Windows.cpp
+  WhatsNewBrowserInitThread.cpp
+  WhatsNewInfoThread.cpp
+  crypto-helpers-mbedtls.cpp
+  platform-windows.cpp
+  system-info-windows.cpp
+  update-helpers.cpp
+  slider-ignorewheel.cpp
+  double-slider.cpp
+  properties-view.cpp
+  spinbox-ignorewheel.cpp
+  qt-wrappers.cpp
+  plain-text-edit.cpp
+  vertical-scroll-area.cpp
+  IconLabel.cpp
+  mocs_compilation_Release.cpp
+  qrc_obs_Release.cpp
+  obf.c
+  win-dll-blocklist.c
+  AutoUpdateThread.cpp
+     Creating library C:/Users/erden/Documents/obs-studio/build_x64/frontend/Release/obs64.lib and object C:/Users/erden/Documents/ob
+  s-studio/build_x64/frontend/Release/obs64.exp
+  Generating code
+  Finished generating code
+  obs-studio.vcxproj -> C:\Users\erden\Documents\obs-studio\build_x64\frontend\Release\obs64.exe
+        .
+  Copy obs-studio to destination
+  Copy dependencies to binary directory (bin/64bit)...
+  Copy Qt plugins platforms to binary directory (bin/64bit/platforms)
+  Copy Qt plugins styles to binary directory (bin/64bit/styles)
+  Copy Qt plugins imageformats to binary directory (bin/64bit/imageformats)
+  Copy Qt plugins iconengines to binary directory (bin/64bit/iconengines)
+  Copy obs-studio resource C:/Users/erden/Documents/obs-studio/frontend/../AUTHORS to library directory
+  Copy obs-studio resources to data directory
+  Building Custom Rule C:/Users/erden/Documents/obs-studio/CMakeLists.txt

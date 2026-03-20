@@ -1,0 +1,67 @@
+AMD(rare) User [GOLF],  — Yesterday at 3:05 AM
+what are the thoughts around lovense plugin doing its own thing replacing obs browser source like SE used to do?
+Image
+ [GOLF], 
+Matt | WizardCM [OW], Role icon, Volunteer Contributor — Yesterday at 3:08 AM
+they don't replace it, they load their own secondary one. i think it just has the same name? disappointing they haven't updated it in so long though
+AMD(rare) User [GOLF],  — Yesterday at 3:08 AM
+ah roger that
+tytan652Role icon, Volunteer Contributor — Yesterday at 3:10 AM
+Now your obs load two times more chromium than random electron/CEF apps. 
+AMD(rare) User [GOLF],  — Yesterday at 3:11 AM
+better than them flat out replacing the browser source like they used to do I suppose
+tytan652Role icon, Volunteer Contributor — Yesterday at 3:12 AM
+Not really because you have two CEF that could fight each other.
+AMD(rare) User [GOLF],  — Yesterday at 3:12 AM
+its for a very specific source they use
+Tiberium [NA],  — Yesterday at 3:12 AM
+And they load the old legacy websocket, as a own variant?
+ [NA], 
+AMD(rare) User [GOLF],  — Yesterday at 3:13 AM
+I assume pre confiugured to connect to their various devices automagically
+ [GOLF], 
+tytan652Role icon, Volunteer Contributor — Yesterday at 3:14 AM
+I mean we enter the land of symbol clash and global context (two version of the same lib loaded), if something goes wrong it would not be a surprise. 
+AMD(rare) User [GOLF],  — Yesterday at 3:15 AM
+¯\_(ツ)_/¯
+above my paygrade
+:LULWW:
+ [GOLF], 
+Tiberium [NA],  — Yesterday at 3:21 AM
+yeah that make sense, but after some years, they could migrate it to the 5.x branch ^^
+ [NA], 
+AMD(rare) User [GOLF],  — Yesterday at 3:22 AM
+I assume in their main niche they are largely dealing with a lot of tech illiterate users that have existing setups that they may break by doing so.
+ [NA], 
+Penwywern [MEOW],  — Yesterday at 3:40 AM
+from what I seen their obs plugin is not develloped and barely maintained
+Tarulia — Yesterday at 3:45 AM
+Kinda funny because that company came up just barely over a year ago now lol
+Wonder what happened to that license thing that was discussed back then
+Penwywern [MEOW],  — Yesterday at 4:17 AM
+last I checked they are now distributing source
+OBS Bot
+APP
+ — Yesterday at 7:14 AM
+
+Lordmau5
+#13229: obs-nvenc: Only update Target Quality in CQVBR mode
+Repository
+obsproject/obs-studio
+Pull Request•Yesterday at 7:14 AM
+Lordmau5 [Ji㏔o],  — Yesterday at 7:17 AM
+Had to do like 4 edits on the description because I kept spotting issues :lordmaLUL: And even now its a bit... all over the place
+I'm not the best when it comes to explaining this stuff in text
+C𝚑𝚒𝚕𝚕𝚊𝚡 — Yesterday at 12:50 PM
+has anyone used an llm in obs yet?
+FenrirRole icon, OBS Project Team — Yesterday at 12:51 PM
+We have no interest in anything to do with LLMs or AI tooling.
+sempd — Yesterday at 6:07 PM
+Can anyone tell me if something changed in the most recent version of OBS updates on Linux? I'm trying to stream using VAAPI H264 on my platform and I'm getting this issue that wasn't happening until 32.1 came out.
+
+E FlvParser | flv_parser.cpp:33 | Unsupported codec : 6                                         
+ E RTMPProvider | rtmp_stream.cpp:1639 | Could not parse flv video
+FenrirRole icon, OBS Project Team — Yesterday at 6:08 PM
+I would recommend ⁠linux-support
+sempd — Yesterday at 6:08 PM
+Good call thanks!
